@@ -1,0 +1,2 @@
+Place Academic Year 2026-27 (Semester 1) event photos in this folder (26 JPG files expected for 13 events).
+See ../README.txt for the full list of expected file names.

@@ -1,0 +1,2 @@
+Place calendar year 2026 event photos and newyear.jpg in this folder (47 JPG files expected: 46 for 23 events + 1 New Year image).
+See ../README.txt for the full list of expected file names.
